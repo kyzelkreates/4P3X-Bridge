@@ -6,6 +6,16 @@ Check a reply or rewrite before you choose to share it.
 
 This is an offline-first beta with an HTML app and Android wrapper. It has no analytics service, paid API dependency or bundled remote model. Use fictional data for your first run.
 
+[![MIT](https://img.shields.io/badge/licence-MIT-b3fa75)](https://github.com/kyzelkreates/4P3X-Bridge/blob/main/LICENSE) [![Community beta](https://img.shields.io/badge/beta-v0.7.0-b87bfa)](https://github.com/kyzelkreates/4P3X-Bridge/releases/tag/v0.7.0)
+
+**[Try the five-minute test](https://github.com/kyzelkreates/4P3X-Bridge/issues/1)**
+
+Open Phone test and choose Try a reversal. Compare “Please cancel the booking” with “Please approve the booking”. Look for the decision warning. Edit a reviewed draft and check that sharing locks again. Stop before sending.
+
+Related projects — [4P3X IntentBench™](https://github.com/kyzelkreates/4P3X-IntentBench) · [4P3X IntentCore™](https://github.com/kyzelkreates/4P3X-IntentCore)
+
+[Take the three-project challenge](CHALLENGE.md)
+
 ## Community boundary
 
 This edition uses invented examples. Its worksheet records observations only. No result grants real permission. See [how the simulator and tests work](COMMUNITY.md).
